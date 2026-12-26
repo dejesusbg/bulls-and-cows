@@ -53,4 +53,4 @@ You need internet, because the buttons and colours are downloaded when you open 
 
 The whole game is one short file: [`app.js`](app.js). [Open an issue](https://github.com/dejesusbg/bulls-and-cows/issues) if something breaks.
 
-The look comes from [md3](https://github.com/dejesusbg/md3).
+The look comes from [md3](https://github.com/dejesusbg/md3) · [MIT license](LICENSE)
